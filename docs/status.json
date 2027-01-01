@@ -1,6 +1,6 @@
 {
   "title": "We Changed IT",
-  "generated": "2027-01-01T00:08:38.505Z",
+  "generated": "2027-01-01T00:13:38.340Z",
   "monitors": [
     {
       "slug": "bpcf",
@@ -12,7 +12,7 @@
       "client": "BPCF",
       "ok": true,
       "code": 200,
-      "ms": 791,
+      "ms": 825,
       "slow": false,
       "reason": null,
       "category": null,
@@ -21,7 +21,7 @@
       "since": "2026-12-09T00:58:41.116Z",
       "failCount": 0,
       "alerted": false,
-      "checkedAt": "2027-01-01T00:08:38.505Z",
+      "checkedAt": "2027-01-01T00:13:38.340Z",
       "cert": {
         "validTo": "2027-03-26",
         "daysLeft": 84,
@@ -50,7 +50,7 @@
       "client": "Je Grote Dag",
       "ok": true,
       "code": 200,
-      "ms": 591,
+      "ms": 280,
       "slow": false,
       "reason": null,
       "category": null,
@@ -59,7 +59,7 @@
       "since": "2026-10-28T13:00:42.377Z",
       "failCount": 0,
       "alerted": false,
-      "checkedAt": "2027-01-01T00:08:38.505Z",
+      "checkedAt": "2027-01-01T00:13:38.340Z",
       "cert": {
         "validTo": "2027-03-17",
         "daysLeft": 75,
@@ -88,7 +88,7 @@
       "client": "Sint en Piet inhuren",
       "ok": true,
       "code": 200,
-      "ms": 334,
+      "ms": 303,
       "slow": false,
       "reason": null,
       "category": null,
@@ -97,7 +97,7 @@
       "since": "2026-09-27T16:46:17.392Z",
       "failCount": 0,
       "alerted": false,
-      "checkedAt": "2027-01-01T00:08:38.505Z",
+      "checkedAt": "2027-01-01T00:13:38.340Z",
       "cert": {
         "validTo": "2027-02-23",
         "daysLeft": 53,
@@ -126,7 +126,7 @@
       "client": "Brouwers Infra",
       "ok": true,
       "code": 200,
-      "ms": 459,
+      "ms": 500,
       "slow": false,
       "reason": null,
       "category": null,
@@ -135,7 +135,7 @@
       "since": "2026-10-11T08:26:15.498Z",
       "failCount": 0,
       "alerted": false,
-      "checkedAt": "2027-01-01T00:08:38.505Z",
+      "checkedAt": "2027-01-01T00:13:38.340Z",
       "cert": {
         "validTo": "2027-02-26",
         "daysLeft": 56,
@@ -165,7 +165,7 @@
       "client": "Brouwers Infra",
       "ok": true,
       "code": 0,
-      "ms": 207,
+      "ms": 428,
       "slow": false,
       "reason": null,
       "category": null,
@@ -174,7 +174,7 @@
       "since": "2026-10-11T08:46:15.977Z",
       "failCount": 0,
       "alerted": false,
-      "checkedAt": "2027-01-01T00:08:38.505Z",
+      "checkedAt": "2027-01-01T00:13:38.340Z",
       "cert": null,
       "certAlertedOn": null,
       "warnings": [
@@ -240,7 +240,7 @@
       "client": "Brouwers Infra",
       "ok": true,
       "code": 0,
-      "ms": 553,
+      "ms": 456,
       "slow": false,
       "reason": null,
       "category": null,
@@ -249,23 +249,24 @@
       "since": "2026-10-11T08:46:15.977Z",
       "failCount": 0,
       "alerted": false,
-      "checkedAt": "2027-01-01T00:08:38.505Z",
+      "checkedAt": "2027-01-01T00:13:38.340Z",
       "cert": null,
       "certAlertedOn": null,
-      "warnings": [],
+      "warnings": [
+        {
+          "key": "rdap",
+          "text": "Register (RDAP) niet bereikbaar; alleen de nameservers gecontroleerd"
+        }
+      ],
       "warnAlerted": [],
       "warnAlertedOn": "2027-01-01",
       "details": {
-        "status": [
-          "active"
-        ],
+        "status": [],
         "nameservers": [
           "apollo.ns.cloudflare.com",
           "liv.ns.cloudflare.com"
         ],
-        "expires": null,
-        "registrar": "ZXCS",
-        "source": "rdap"
+        "source": "dns"
       },
       "uptime": {
         "d1": 100,
@@ -284,16 +285,16 @@
       "client": null,
       "ok": false,
       "code": 0,
-      "ms": 305,
+      "ms": 277,
       "slow": false,
       "reason": "SSL-certificaat ongeldig (zelf ondertekend) (DEPTH_ZERO_SELF_SIGNED_CERT) — voor TRAEFIK DEFAULT CERT, uitgegeven door TRAEFIK DEFAULT CERT, geldig tot 2027-12-22",
       "category": "cert",
       "ip": "93.114.128.85",
       "flaky": false,
       "since": "2026-10-09T23:31:22.545Z",
-      "failCount": 15244,
+      "failCount": 15245,
       "alerted": true,
-      "checkedAt": "2027-01-01T00:08:38.505Z",
+      "checkedAt": "2027-01-01T00:13:38.340Z",
       "cert": {
         "validTo": "2027-12-22",
         "daysLeft": 355,
@@ -323,7 +324,7 @@
       "client": "KW Advies",
       "ok": true,
       "code": 0,
-      "ms": 736,
+      "ms": 549,
       "slow": false,
       "reason": null,
       "category": null,
@@ -332,7 +333,7 @@
       "since": "2026-10-11T08:46:15.977Z",
       "failCount": 0,
       "alerted": false,
-      "checkedAt": "2027-01-01T00:08:38.505Z",
+      "checkedAt": "2027-01-01T00:13:38.340Z",
       "cert": null,
       "certAlertedOn": null,
       "warnings": [
@@ -398,7 +399,7 @@
       "client": "KW Advies",
       "ok": true,
       "code": 0,
-      "ms": 20002,
+      "ms": 324,
       "slow": false,
       "reason": null,
       "category": null,
@@ -407,7 +408,7 @@
       "since": "2026-10-11T08:46:15.977Z",
       "failCount": 0,
       "alerted": false,
-      "checkedAt": "2027-01-01T00:08:38.505Z",
+      "checkedAt": "2027-01-01T00:13:38.340Z",
       "cert": null,
       "certAlertedOn": null,
       "warnings": [
@@ -446,7 +447,7 @@
       "client": "Biesbroek",
       "ok": true,
       "code": 200,
-      "ms": 1455,
+      "ms": 889,
       "slow": false,
       "reason": null,
       "category": null,
@@ -455,7 +456,7 @@
       "since": "2026-12-29T22:41:41.498Z",
       "failCount": 0,
       "alerted": false,
-      "checkedAt": "2027-01-01T00:08:38.505Z",
+      "checkedAt": "2027-01-01T00:13:38.340Z",
       "cert": {
         "validTo": "2027-03-22",
         "daysLeft": 80,
@@ -469,7 +470,7 @@
       "details": null,
       "uptime": {
         "d1": 100,
-        "d7": 83.52,
+        "d7": 83.53,
         "d30": 94.71,
         "d90": 96.65
       }
@@ -484,7 +485,7 @@
       "client": "Biesbroek",
       "ok": true,
       "code": 200,
-      "ms": 155,
+      "ms": 150,
       "slow": false,
       "reason": null,
       "category": null,
@@ -493,7 +494,7 @@
       "since": "2026-12-29T22:41:41.498Z",
       "failCount": 0,
       "alerted": false,
-      "checkedAt": "2027-01-01T00:08:38.505Z",
+      "checkedAt": "2027-01-01T00:13:38.340Z",
       "cert": {
         "validTo": "2027-03-22",
         "daysLeft": 80,
@@ -507,7 +508,7 @@
       "details": null,
       "uptime": {
         "d1": 100,
-        "d7": 83.52,
+        "d7": 83.53,
         "d30": 94.75,
         "d90": 96.37
       }
@@ -522,16 +523,16 @@
       "client": null,
       "ok": false,
       "code": 0,
-      "ms": 664,
+      "ms": 796,
       "slow": false,
       "reason": "SSL-certificaat ongeldig (zelf ondertekend) (DEPTH_ZERO_SELF_SIGNED_CERT) — voor localhost, uitgegeven door localhost, geldig tot 2029-10-29",
       "category": "cert",
       "ip": "185.104.28.238",
       "flaky": false,
       "since": "2026-10-09T23:31:22.545Z",
-      "failCount": 15244,
+      "failCount": 15245,
       "alerted": true,
-      "checkedAt": "2027-01-01T00:08:38.505Z",
+      "checkedAt": "2027-01-01T00:13:38.340Z",
       "cert": {
         "validTo": "2029-10-29",
         "daysLeft": 1032,
@@ -560,7 +561,7 @@
       "client": null,
       "ok": true,
       "code": 200,
-      "ms": 509,
+      "ms": 480,
       "slow": false,
       "reason": null,
       "category": null,
@@ -569,7 +570,7 @@
       "since": "2026-10-09T23:31:22.545Z",
       "failCount": 0,
       "alerted": false,
-      "checkedAt": "2027-01-01T00:08:38.505Z",
+      "checkedAt": "2027-01-01T00:13:38.340Z",
       "cert": {
         "validTo": "2027-01-31",
         "daysLeft": 30,
